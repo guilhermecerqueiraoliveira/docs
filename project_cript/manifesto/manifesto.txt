@@ -1,0 +1,26 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+A tecnologia mudou. Nosso direito à privacidade não.
+Hoje quase tudo o que fazemos deixa algum registro. Conversas, pesquisas, compras e amizades são armazenados e analisados. Aos poucos, trocamos privacidade por conveniência, muitas vezes sem perceber.
+Eu não acredito que privacidade seja um privilégio. Também não acredito que ela precise ser justificada. Fechar a porta de casa não significa que temos algo a esconder. Significa apenas que sabemos o valor do que é nosso.
+A criptografia faz exatamente isso no mundo digital.
+Ela não existe para esconder a verdade. Ela existe para permitir que cada pessoa decida o que deseja compartilhar, com quem e quando.
+Governos mudam. Empresas mudam. Leis mudam. Interesses mudam.
+A matemática permanece.
+Por isso acredito mais em protocolos do que em promessas. Mais em código aberto do que em confiança cega. Mais em regras que qualquer pessoa possa verificar do que em autoridades que esperam ser acreditadas.
+O SKP nasceu dessa ideia.
+Não para substituir tudo o que existe, nem para prometer uma solução perfeita. Ele existe porque acredito que sistemas realmente livres precisam nascer da descentralização, da transparência e da criptografia.
+A tecnologia continuará mudando. Novas redes surgirão. Novos algoritmos aparecerão.
+Mas enquanto houver pessoas dispostas a construir sistemas que coloquem a liberdade acima da conveniência, esse trabalho continuará fazendo sentido.
+A liberdade não é concedida.
+Ela é construída.
+E, na era digital, ela é construída com criptografia.
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYKADkWIQSwxVjGAELW2Tt5ikZesKfe4EfDpAUCakcu/hsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwyLDEACgkQXrCn3uBHw6QtSgEA/Q4+nsxXInpoWYPkdh6j
+6ZU+VTbWboUhyJft/joTwKIBAPzc0oLBmAxtudoGOtZVx9w+MlVRKZHmtFWspPAn
+ur4G
+=sADR
+-----END PGP SIGNATURE-----
